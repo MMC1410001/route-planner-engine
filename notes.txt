@@ -1,0 +1,4 @@
+1. Give a comparison of before and after for routes (Time saved, distance saved, best order)
+2. Host the poc and share it with stakeholder
+3. Check in google maps if real time updates is given time to time
+4. Give cost estimation in doc per routes and overall cost with limitations per service

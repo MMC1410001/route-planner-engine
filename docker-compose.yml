@@ -1,0 +1,22 @@
+#version: "3.9"
+
+services:
+  route-optimizer:
+    build: .
+    container_name: route-optimizer
+    ports:
+      - "8501:8501"
+
+    # Option A (recommended for Docker): pass API key via env var
+    # environment:
+    #   - OLA_MAP_API_KEY=${OLA_MAP_API_KEY}
+
+    # Option B: mount Streamlit secrets file (works if your code reads st.secrets)
+    # volumes:
+    #   - ./.streamlit:/app/.streamlit:ro
+
+    # Optional: persist any future exports/logs you generate
+    volumes:
+      - ./data:/app/data
+
+    restart: unless-stopped
